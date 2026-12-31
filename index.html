@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>איזה כיף שהיית בסדנה | קייק בכיף</title><link rel="icon" href="logo-round.png"><meta name="theme-color" content="#fbd9e3">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;700;800&display=swap">
+<style>
+:root{--wine:#6b1230;--deep:#4b0a20;--rose:#9c606c;--pink:#f6b3c8;--blush:#fde3ea;--cream:#fffaf6}
+*{box-sizing:border-box}html{background:#fbd9e3}body::before{content:'';position:fixed;inset:0;z-index:-1;background:radial-gradient(ellipse 75% 70% at 50% 30%,#fffaf6,#fdeaf0 45%,#f9cddb)}body{margin:0;color:#4a2a33;font:400 18px/1.55 Rubik,Arial,sans-serif;text-align:center;overflow-x:clip}
+p{margin:0}main{position:relative;z-index:1;max-width:500px;margin:auto}
+main>*:not(.fruit){position:relative;z-index:1}.photo{display:block;width:100%}
+.logo{display:block;width:200px;margin:16px auto 10px}.hero{border-radius:36px;width:calc(100% - 24px);margin:0 12px;box-shadow:0 12px 26px #6b123030}
+.pad{padding:0 24px}h1{font-weight:800;font-size:36px;line-height:1.12;color:var(--wine);margin:26px 0 10px}h2{font-weight:800;font-size:28px;line-height:1.2;color:var(--wine);margin:0 0 8px}
+.card{display:block;width:74%;margin:28px auto 0;perspective:900px}.card img{display:block;width:100%;border:9px solid #fff;border-radius:22px;box-shadow:0 16px 34px #6b123038;transform:rotate(-2deg);transition:transform .35s cubic-bezier(.3,1.8,.5,1)}.card:hover img{transform:rotate(0) scale(1.03)}
+.acts{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:30px}
+.btn{--c:var(--wine);position:relative;isolation:isolate;overflow:hidden;display:inline-flex;align-items:center;gap:11px;height:52px;padding:0 6px 0 20px;border:1.5px solid var(--c);border-radius:999px;background:#fffaf6;color:var(--wine);font:500 16.5px/1 Rubik,Arial,sans-serif;text-decoration:none;white-space:nowrap;cursor:pointer;touch-action:manipulation;-webkit-tap-highlight-color:transparent;transition:color .25s .08s,transform .45s cubic-bezier(.3,2.6,.5,1)}
+.btn b{position:relative;display:grid;place-items:center;width:38px;height:38px;color:#fff}.btn b::before{content:"";position:absolute;inset:0;z-index:-1;border-radius:50%;background:var(--c);transition:transform .5s cubic-bezier(.5,0,.2,1)}
+.btn svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;transition:transform .45s cubic-bezier(.3,2.4,.5,1)}
+.btn.on{color:#fff}.btn.on b::before{transform:scale(16)}.btn.on svg{transform:rotate(-12deg) scale(1.18)}.btn:active{transform:scale(.93)}
+@media(hover:hover){.btn:hover{color:#fff}.btn:hover b::before{transform:scale(16)}.btn:hover svg{transform:rotate(-12deg) scale(1.18)}}
+.ig{--c:var(--rose)}@media(max-width:480px){.acts{gap:8px;padding:0 10px}.acts .btn{font-size:15px;gap:8px;height:50px;padding:0 5px 0 14px}}.btn .ar{transition:transform .4s}.btn.on .ar,.btn:hover .ar{animation:dl .7s ease-in-out infinite}@keyframes dl{50%{transform:translateY(3px)}}
+.btn:focus-visible,.card:focus-visible{outline:4px solid #1b98a8;outline-offset:4px}
+.mom{margin-top:52px;padding:0 24px 64px}.mom h2{font-size:31px;margin-top:10px}.mom .btn{margin-top:22px}.mom small{display:block;max-width:350px;margin:16px auto 0;font-size:15.5px;line-height:1.5;color:#7a4452}
+.gift{position:relative;display:block;width:290px;height:262px;margin:auto;padding:0;border:0;background:none;cursor:pointer;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+.gift svg,.gift img{position:absolute;overflow:visible}.gift .box{left:35px;bottom:0;width:220px;z-index:2}.gift .lid{left:25px;bottom:112px;width:240px;z-index:3;transform-origin:92% 100%;transform:translate(6px,-58px) rotate(13deg);transition:transform .6s cubic-bezier(.3,1.9,.5,1)}
+.gift img{width:var(--w);left:var(--l);bottom:var(--b);z-index:1;transform:rotate(var(--a));transition:transform .65s cubic-bezier(.3,1.9,.5,1) var(--t);filter:drop-shadow(0 4px 5px #6b123026)}
+.gift.shut .lid{transform:none}.gift.shut img{transform:translateY(74px) scale(.72);transition:transform .22s}.gift:hover:not(.shut) .lid{transform:translate(10px,-70px) rotate(19deg)}.gift:focus-visible{outline:4px solid #1b98a8;outline-offset:8px;border-radius:24px}
+.fruit{position:absolute;z-index:0;width:var(--s);cursor:pointer;filter:drop-shadow(0 8px 8px #6b123033);animation:bob 5s ease-in-out var(--d) infinite}
+.side{position:fixed;top:0;bottom:0;width:calc((100vw - 500px)/2)}.r{right:0}.l{left:0}@media(max-width:899px){.side{display:none}}@media(min-width:900px){.fruit{display:none}}
+.bubble{position:absolute;width:min(var(--s),46%);aspect-ratio:1;border-radius:50%;display:grid;place-items:center;overflow:hidden;cursor:pointer;background:radial-gradient(circle at 32% 26%,#fff,#ffffffa6 32%,#ffffff40 70%,#ffffffb3);box-shadow:inset 0 0 22px #fff,inset -8px -10px 22px #f093af59,0 14px 28px #6b123026;animation:bob 6s ease-in-out var(--d) infinite}
+.bubble img{width:66%;max-height:66%;object-fit:contain;filter:drop-shadow(0 6px 6px #6b123040);transition:transform .4s cubic-bezier(.3,2.2,.5,1)}.bubble img[src^=logo]{width:100%;max-height:100%;filter:none}.bubble::after{content:"";position:absolute;top:9%;left:19%;width:17%;height:8%;border-radius:50%;background:#fffc;transform:rotate(-34deg);pointer-events:none}.bubble:hover img{transform:scale(1.15) rotate(8deg)}
+.pop{animation:pop .55s cubic-bezier(.3,1.8,.5,1)!important}
+.bit{position:fixed;z-index:9;pointer-events:none;width:14px;height:14px;border-radius:50%;box-shadow:inset 2px 2px 4px #fffb}
+@keyframes bob{50%{transform:translateY(-14px) rotate(5deg)}}@keyframes pop{35%{transform:scale(.7)}65%{transform:scale(1.22) rotate(10deg)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style></head><body>
+<div class="side r" aria-hidden="true"><span class="bubble" style="top:3%;right:12%;--s:190px;--d:-0s"><img src="mango.webp" alt=""></span><span class="bubble" style="top:6%;right:62%;--s:150px;--d:-3s"><img src="logo-round.png" alt=""></span><span class="bubble" style="top:29%;right:55%;--s:210px;--d:-5s"><img src="raspberry.webp" alt=""></span><span class="bubble" style="top:36%;right:6%;--s:170px;--d:-2s"><img src="banana.webp" alt=""></span><span class="bubble" style="top:62%;right:48%;--s:150px;--d:-1s"><img src="lemon.webp" alt=""></span><span class="bubble" style="top:77%;right:10%;--s:165px;--d:-6s"><img src="cocoa.webp" alt=""></span></div><div class="side l" aria-hidden="true"><span class="bubble" style="top:4%;left:56%;--s:180px;--d:-2s"><img src="red.webp" alt=""></span><span class="bubble" style="top:9%;left:10%;--s:170px;--d:-5s"><img src="logo-round.png" alt=""></span><span class="bubble" style="top:33%;left:14%;--s:200px;--d:-1s"><img src="pepper.webp" alt=""></span><span class="bubble" style="top:31%;left:66%;--s:130px;--d:-4s"><img src="lemon.webp" alt=""></span><span class="bubble" style="top:62%;left:10%;--s:165px;--d:-3s"><img src="mango.webp" alt=""></span><span class="bubble" style="top:70%;left:54%;--s:170px;--d:-6s"><img src="logo-round.png" alt=""></span></div>
+<main><img class="fruit " src="pepper.webp" alt="" style="top:560px;left:-26px;--s:92px;--d:-1s"><img class="fruit " src="lemon.webp" alt="" style="top:640px;right:-30px;--s:92px;--d:-3s"><img class="fruit " src="mango.webp" alt="" style="top:860px;left:-34px;--s:100px;--d:-4s"><img class="fruit " src="cocoa.webp" alt="" style="top:850px;right:-38px;--s:96px;--d:-2s">
+<img class="logo" src="logo.png" alt="קייק בכיף">
+<img class="photo hero" src="workshop.jpg" alt="ידיים מחזיקות את הפירות שהוכנו בסדנה">
+<div class="pad"><h1>איזה כיף<br>שהיית בסדנה שלי!</h1>
+<p>אני מפרגנת לך במתכון שלי, כדי שתכיני את הפירות שוב בבית.</p></div>
+<a target="_blank" rel="noopener" class="card" href="recipe.jpg"><img src="recipe.jpg" alt="מתכון קינוחי פירות"></a>
+<div class="pad acts"><button class="btn" id="s"><b><svg viewBox="0 0 24 24"><path class="ar" d="M12 4v11m-5-4.5 5 4.5 5-4.5"/><path d="M5 20h14"/></svg></b><span>לשמור את המתכון</span></button>
+<a target="_blank" rel="noopener" class="btn ig" href="https://www.instagram.com/cake_bekef/"><b><svg viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17 7h.01"/></svg></b><span>לעקוב אחריי</span></a></div>
+<div class="mom"><button class="gift" id="g" aria-label="לפתוח את המתנה">
+<img src="mango.webp" alt="" style="--w:84px;--l:48px;--b:92px;--a:-14deg;--t:.02s"><img src="red.webp" alt="" style="--w:76px;--l:164px;--b:94px;--a:16deg;--t:.1s"><img src="lemon.webp" alt="" style="--w:80px;--l:106px;--b:112px;--a:4deg;--t:.06s">
+<svg class="box" viewBox="0 0 220 120"><path d="M8 6H212L204 108Q203 117 194 117H26Q17 117 16 108Z" fill="#f6b3c8" stroke="#6b1230" stroke-width="2.5" stroke-linejoin="round"/><path d="M94 7H126V116H94Z" fill="#6b1230"/><g fill="none" stroke="#9c606c" stroke-width="3" stroke-linecap="round"><path d="M34 34l8 5M66 28l-3 9M50 62l9-3M30 84l5 8M74 88l8 4M74 60l2 9M146 32l9 4M184 30l-4 8M162 62l8-4M192 66l-3 8M144 88l3 8M176 92l9-3"/></g></svg>
+<svg class="lid" viewBox="0 0 240 70"><path d="M120 34C98 2 62 2 68 22C72 36 98 38 120 34C142 38 168 36 172 22C178 2 142 2 120 34Z" fill="#9c606c" stroke="#6b1230" stroke-width="2.5" stroke-linejoin="round"/><rect x="4" y="34" width="232" height="33" rx="9" fill="#fde3ea" stroke="#6b1230" stroke-width="2.5"/><path d="M103 35H137V66H103Z" fill="#6b1230"/></svg></button>
+<h2>אמא, זה בשבילך</h2><p>הבת שלך הייתה בסדנה שלי, אז כשתחגגו איתי את יום ההולדת שלה, מחכה לה מתנה ממני.</p>
+<a target="_blank" rel="noopener" class="btn" href="https://wa.me/972509350179?text=%D7%94%D7%99%D7%99%21%20%D7%94%D7%91%D7%AA%20%D7%A9%D7%9C%D7%99%20%D7%94%D7%99%D7%99%D7%AA%D7%94%20%D7%90%D7%A6%D7%9C%D7%9A%20%D7%91%D7%A1%D7%93%D7%A0%D7%94%20%D7%95%D7%9E%D7%97%D7%9B%D7%94%20%D7%9C%D7%94%20%D7%9E%D7%AA%D7%A0%D7%94%20%D7%9E%D7%9E%D7%9A%20%F0%9F%8E%81%0A%D7%94%D7%91%D7%AA%20%D7%A9%D7%9C%D7%99%20%D7%AA%D7%97%D7%92%D7%95%D7%92%20%D7%99%D7%95%D7%9D%20%D7%94%D7%95%D7%9C%D7%93%D7%AA%20%D7%91%D7%AA%D7%90%D7%A8%D7%99%D7%9A%20____"><b><svg viewBox="0 0 24 24"><path d="M4 20l1.3-4A8.2 8.2 0 1 1 8.300 18.900Z"/><path d="M9 8.700c0 3.600 2.700 6.300 6.300 6.300l.9-1.900-2.100-1.100-1 .9c-.9-.4-1.600-1.100-2-2l.9-1L10.900 7.800Z" stroke-width="1.500"/></svg></b><span>לשמור לה את המתנה</span></a>
+<small>כדאי לשלוח לי הודעה כבר עכשיו. השיחה בינינו תישאר אצלך, וכשתרצי לחגוג פשוט תכתבי לי שם.</small></div>
+</main><script>
+let f;fetch('recipe.jpg').then(r=>r.blob()).then(b=>f=new File([b],'המתכון-של-קייק-בכיף.jpg',{type:'image/jpeg'})).catch(()=>{});
+document.getElementById('s').onclick=async()=>{
+ if(f&&matchMedia('(pointer:coarse)').matches&&navigator.canShare&&navigator.canShare({files:[f]})){try{await navigator.share({files:[f]});return}catch(e){if(e.name==='AbortError')return}}
+ const a=document.createElement('a');a.href='recipe.jpg';a.download='המתכון-של-קייק-בכיף.jpg';document.body.append(a);a.click();a.remove()};
+const calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+function burst(x,y){if(calm)return;for(let i=0;i<14;i++){const b=document.createElement('i');b.className='bit';b.style.cssText=`left:${x}px;top:${y}px;background:${['#6b1230','#f6a9c1','#9c606c','#ffdce6'][i%4]}`;document.body.append(b);
+ const t=i/14*6.28,r=50+Math.random()*70;b.animate([{transform:'scale(1)'},{transform:`translate(${Math.cos(t)*r}px,${Math.sin(t)*r+30}px) scale(0)`}],{duration:750,easing:'cubic-bezier(.1,.7,.3,1)'}).onfinish=()=>b.remove()}}
+document.querySelectorAll('.bubble,.fruit').forEach(e=>e.addEventListener('pointerdown',v=>{burst(v.clientX,v.clientY);e.classList.remove('pop');void e.offsetWidth;e.classList.add('pop');e.addEventListener('animationend',()=>e.classList.remove('pop'),{once:true})}));
+document.querySelectorAll('.btn').forEach(e=>e.addEventListener('pointerdown',v=>{burst(v.clientX,v.clientY);e.classList.add('on');setTimeout(()=>e.classList.remove('on'),900)}));
+const g=document.getElementById('g');g.onclick=()=>{if(g.classList.contains('shut'))return;g.classList.add('shut');setTimeout(()=>{g.classList.remove('shut');const q=g.getBoundingClientRect();burst(q.left+q.width/2,q.top+110);burst(q.left+q.width/2,q.top+70)},420)};
+</script></body></html>
